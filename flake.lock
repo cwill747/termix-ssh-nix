@@ -25,11 +25,11 @@
     "termix-src": {
       "flake": false,
       "locked": {
-        "lastModified": 1793574964,
-        "narHash": "sha256-yBLl9CcZD0dK+6tnulOL0qyQYTKOHaOY9pLGAps8Smk=",
+        "lastModified": 1796173527,
+        "narHash": "sha256-YdAssBzQ/1u5bi8KKEmucjx+3uFYxB7VnijC8Szs8Is=",
         "owner": "Termix-SSH",
         "repo": "Termix",
-        "rev": "1d4eac3e20169dd0b4f60f8858adff799227dfc6",
+        "rev": "24f10f73f18669da8485e280235cc3def50bd1b2",
         "type": "github"
       },
       "original": {
